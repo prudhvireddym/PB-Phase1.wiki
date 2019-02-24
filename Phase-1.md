@@ -31,6 +31,13 @@
 ![](https://github.com/prudhvireddym/PB-Phase1/blob/master/Screenshots/Untitled%203.jpg)
 ## Spark URL count:
 ![](https://github.com/prudhvireddym/PB-Phase1/blob/master/Screenshots/Untitled%204.jpg)
+## OUTPUT LINKS:
+### Hadoop log and output:
+URL:(https://github.com/prudhvireddym/PB-Phase1/tree/master/Hadoop)
+
+
+ 
+ 
 
   
 

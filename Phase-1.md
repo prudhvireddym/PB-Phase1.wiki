@@ -1,8 +1,8 @@
 # Twitter Application:
 ## Team Members:
-## Prudhvi Reddy M (Student id:16274334)
-## Vignan Reddy (Student id:16272056)
-## Prathyusha Reddy (Student id:16280263).
+###  Prudhvi Reddy M (Student id:16274334)
+### Vignan Reddy (Student id:16272056)
+###  Prathyusha Reddy (Student id:16280263).
 # HADOOP:
 
 1)  Written code to get tweets from tweets from twitter using "tweety" API. The code is stored in twitterdata1.py file.
